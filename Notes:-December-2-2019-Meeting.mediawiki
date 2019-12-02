@@ -1,0 +1,25 @@
+December 2, 2019
+6pm Meeting via Zoom
+
+Members Present:
+
+* Open: Introductions
+- Jenna: lives in Portland, open to organizing elements of hackathon. Project/product management
+- Dan: Developer, worked in tech 5 years, most interested in thinking about what kind of projects people can do
+- Hannah: Previously worked in content/ product dev, working on software consulting & building company funded by MTI. Interested in organizing. Technical background in information systems, data organization. 
+- Lucas: React, Drupal dev. Currently doing micromasters in data science.
+- Kai: studied CS & has worked as a developer in the past. Focused on privacy and security. 
+* Roles
+* - outreach/partnerships, project planning, venue, sponsorship, volunteer management, Etc!
+* Goals
+* Projects:
+- Clean Elections/ Transparency, Scorecard, Civic Guide
+Campaign finance: Can we talk to clerk? Can we have standard, single CSV file? What would make her job easier? What are the clerk's pain points?
+** Interview the Clerk & Document it?
+*What's the structure for working on it further? What would qualify an idea to move it forward?
+
+* Community Needs
+* Program timing
+* Resource needs 
+
+Cadence of next meeting/ timing
