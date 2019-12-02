@@ -3,12 +3,12 @@ December 2, 2019
 
 Members Present:
 
-Open: Introductions
-Roles
-- outreach/partnerships, project planning, venue, sponsorship, volunteer management, Etc!
-Goals
-Community Needs
-Program timing
-Resource needs 
+* Open: Introductions
+* Roles
+* - outreach/partnerships, project planning, venue, sponsorship, volunteer management, Etc!
+* Goals
+* Community Needs
+* Program timing
+* Resource needs 
 
 Cadence of next meeting/ timing
