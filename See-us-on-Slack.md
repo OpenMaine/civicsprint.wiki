@@ -1,0 +1,1 @@
+Join the discussion on the #e-civicsprint channel in OpenMaine Slack
