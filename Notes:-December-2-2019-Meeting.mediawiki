@@ -16,10 +16,15 @@ Members Present:
 - Clean Elections/ Transparency, Scorecard, Civic Guide
 Campaign finance: Can we talk to clerk? Can we have standard, single CSV file? What would make her job easier? What are the clerk's pain points?
 ** Interview the Clerk & Document it?
-*What's the structure for working on it further? What would qualify an idea to move it forward?
+**What's the structure for working on it further? What would qualify an idea to move it forward?
+* Is it possible to scrape data on the bills for the legislature? Lucas volunteered to 
+* Civic info: How to attend a meeting and participate in a city council meeting. How to participate in a town meeting. Explain property taxes, TIFs.
 
-* Community Needs
-* Program timing
-* Resource needs 
+Action Items: 
+Jenna is going to look into Maine Ballot, & what can be copied from site, changed/adapted
+Hannah will reach out to legislative contacts
+Lucas will do research on other open source civic guide project
+Dan will do research on the legislative website APIs
+Em will reach out to city clerk
 
-Cadence of next meeting/ timing
+Next meeting: 12/10, 6pm (via zoom or in person)
