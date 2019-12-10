@@ -9,10 +9,11 @@ Discussion: What kind of applications could we build from a database of bills?
 * Make your own scorecard
 * Allow legislators to share bills with constituents easily
 
-Jenna: will contribute to outreach list
-Lucas: big projects until the 16th
-Hannah: will contribute to outreach list, mentioned Brunswick library as possible meeting spot
-Em: will create spreadsheet for tracking outreach, share here. Will also contribute to outreach list.
+Action items:
+* Jenna: will contribute to outreach list
+* Lucas: big projects until the 16th
+* Hannah: will contribute to outreach list, mentioned Brunswick library as possible meeting spot
+* Em: will create spreadsheet for tracking outreach, share here. Will also contribute to outreach list.
 
 Next meetup in person, Thursday 19th of Dec:
 - Discuss location
